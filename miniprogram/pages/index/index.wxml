@@ -1,0 +1,74 @@
+<page-meta>
+  <navigation-bar 
+    title="温州医学院附属第一医院戒烟门诊登记表" 
+    back="{{false}}" 
+    color="black" 
+    background="#FFFFFF"
+  />
+</page-meta>
+
+<view class="survey-container" style="height: 1391rpx; display: block; box-sizing: border-box">
+
+  <form bindsubmit="formSubmit">
+
+    <!-- 1. 姓名 -->
+    <view class="form-item">
+      <text class="label">1. 姓名：</text>
+      <input class="input" name="name" placeholder="请输入姓名" />
+    </view>
+
+    <!-- 2. 性别 -->
+    <view class="form-item">
+      <text class="label" style="width: 154rpx; display: block; box-sizing: border-box">2. 性别：</text>
+      <radio-group name="gender" class="radio-group">
+        <label class="radio-label"><radio value="1"/>男</label>
+        <label class="radio-label"><radio value="2"/>女</label>
+      </radio-group>
+    </view>
+
+    <!-- 3. 年龄 -->
+    <view class="form-item">
+      <text class="label">3. 年龄：</text>
+      <input class="input" name="age" type="number" placeholder="请输入年龄"/>
+    </view>
+
+    <!-- 4. 体重 身高 -->
+    <view class="form-item">
+      <text class="label">4. 体重：</text>
+      <input class="input-short" name="weight" type="digit"/>
+      <text class="unit">kg</text>
+
+      <text class="label" style="width: 125rpx; display: block; box-sizing: border-box; left: 0rpx; top: 0rpx">身高：</text>
+      <input class="input-short" name="height" type="digit"/>
+      <text class="unit">cm</text>
+    </view>
+
+    <!-- 5. 文化程度 -->
+    <view class="form-item" style="height: 145rpx; display: flex; box-sizing: border-box">
+      <text class="label">5. 文化程度：</text>
+      <radio-group name="education" class="radio-group">
+        <label class="radio-label"><radio value="1"/>小学或小学以下</label>
+        <label class="radio-label"><radio value="2"/>中学</label>
+        <label class="radio-label" style="position: relative; left: 410rpx; top: -47rpx"><radio value="3"/>大学或大学以上</label>
+      </radio-group>
+    </view>
+
+    <!-- 6. 吸烟 -->
+    <view class="form-item" style="position: relative; left: 0rpx; top: 12rpx">
+      <text class="label">6. 开始吸烟年龄：</text>
+      <input class="input-short" name="smokeStartAge" type="number"/>
+      <text class="unit">岁</text>
+
+      <text class="label" style="position: relative; left: 29rpx; top: 0rpx">吸烟年限：</text>
+      <input class="input-short" name="smokeYears" type="number"/>
+      <text class="unit">年</text>
+    </view>
+
+    <!-- 按钮 -->
+    <view class="submit-btn">
+      <button form-type="submit" type="primary">提交问卷</button>
+    </view>
+
+  </form>
+
+</view>
